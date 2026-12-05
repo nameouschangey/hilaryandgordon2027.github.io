@@ -3,14 +3,21 @@
     margin:0;
 }
 
-body {
+body{
     text-align: center;
-    color:#5f5448;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    background: url("./morris.jpg");
+    color:#328eff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: url("./background2.png");
     background-size: cover;
-    background-color: rgb(141, 140, 109);
-    background-blend-mode: darken;
+    background-blend-mode: lighten;
+    background-color: rgb(77, 202, 135);
+}
+
+body2 {
+    text-align: center;
+    color:#3a2c1c;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #ffffff;
 }
 
 .flower {
@@ -19,29 +26,40 @@ body {
 }
 
 .container {
-    margin-top: 100px;
     display: flex;
     flex-direction: column;
     min-width: 400px;
     max-width: 800px;
     width:80%;
-    height: 100%;
+    min-height: 100%;
     margin-left: auto;
     margin-right: auto;
-    margin-bottom: 50px;
-    background-color: #dcead5;
+    background-color: #ffffff;
+}
+
+.spacer {
+    background-image: url("divider.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-top: 50px;
+    padding-top:100px;
 }
 
 .shadow {
     
-    border-style: solid;
-    border-color: #aaa;
-    border-width: 0px;
-    box-shadow: 0px 5px 10px 10px #46775be4;
+    border-style: double;
+    border-color: #ffffff;
+    border-width: 10px;
 }
 
 h1,h2,h3 {
     padding-top: 25px;
+    text-align: center;
+}
+
+.centered {
+    margin-left:auto;
+    margin-right:auto;
     text-align: center;
 }
 
