@@ -13,18 +13,6 @@ body{
     background-color: rgb(77, 202, 135);
 }
 
-body2 {
-    text-align: center;
-    color:#3a2c1c;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    background-color: #ffffff;
-}
-
-.flower {
-    position:absolute;
-    z-index: 20;
-}
-
 .container {
     display: flex;
     flex-direction: column;
@@ -61,14 +49,6 @@ h1,h2,h3 {
     margin-left:auto;
     margin-right:auto;
     text-align: center;
-}
-
-.round {
-    padding-top: 100px;
-    border-top-left-radius: 100vw 100vw;
-    border-top-right-radius: 100vw 100vw;
-    border-bottom-right-radius: 1vw;
-    border-bottom-left-radius: 1vw;
 }
 
 .maincontent {
