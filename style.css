@@ -3,6 +3,11 @@
     margin:0;
 }
 
+@font-face {
+  font-family: 'Handlee';
+  src: URL('Handlee-Regular.ttf') format('truetype');
+}
+
 body{
     text-align: center;
     color:#1989cf;
