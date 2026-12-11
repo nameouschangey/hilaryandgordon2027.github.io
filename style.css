@@ -5,13 +5,27 @@
 
 body{
     text-align: center;
-    color:#328eff;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:#1989cf;
+    ccolor:#cc5fab;
+    font-family: 'Handlee', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: medium;
     background: url("./background2.png");
     background-size: cover;
     background-blend-mode: lighten;
     background-color: rgb(77, 202, 135);
+}
+
+h1,h2,h3 {
+    color:#037eca;
+    ccolor:#ae2385;
+    padding-top: 25px;
+    text-align: center;
+}
+
+.bgbird{
+    background: url("./background.png");
+    background-size: cover;
+    background-blend-mode: lighten;
 }
 
 .container {
@@ -41,10 +55,7 @@ body{
     border-width: 10px;
 }
 
-h1,h2,h3 {
-    padding-top: 25px;
-    text-align: center;
-}
+
 
 .centered {
     margin-left:auto;
