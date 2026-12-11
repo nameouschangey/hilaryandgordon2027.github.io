@@ -5,7 +5,7 @@
 
 @font-face {
   font-family: 'Handlee';
-  src: URL('Handlee-Regular.ttf') format('truetype');
+  src: URL('assets/Handlee-Regular.ttf') format('truetype');
 }
 
 body{
@@ -14,7 +14,7 @@ body{
     ccolor:#cc5fab;
     font-family: 'Handlee', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: medium;
-    background: url("./background2.png");
+    background: url("./assets/background.png");
     background-size: cover;
     background-blend-mode: lighten;
     background-color: rgb(77, 202, 135);
@@ -28,9 +28,32 @@ h1,h2,h3 {
 }
 
 .bgbird{
-    background: url("./background.png");
+    background: url("./assets/background.png");
     background-size: cover;
     background-blend-mode: lighten;
+}
+
+.rightborder {
+    background-image: url("assets/flowers.png" );
+    background-repeat: repeat-y;
+    height: 100%;
+    position: absolute;
+    width: 200px;
+    transform:scaleX(-1);
+    left: -150px;
+    z-index: -1;
+}
+
+.leftborder {
+    background-image: url("assets/flowers.png" );
+    background-repeat: repeat-y;
+    background-position-y: 75%;
+    height: 100%;
+    position: absolute;
+    width: 200px;
+    transform:scaleX();
+    right: -150px;
+    z-index: -1;
 }
 
 .container {
@@ -43,10 +66,11 @@ h1,h2,h3 {
     margin-left: auto;
     margin-right: auto;
     background-color: #ffffff;
+    position:relative
 }
 
 .spacer {
-    background-image: url("divider.png");
+    background-image: url("assets/divider.png");
     background-repeat: no-repeat;
     background-size: contain;
     margin-top: 50px;
