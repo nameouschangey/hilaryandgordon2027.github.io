@@ -7,6 +7,7 @@ body{
     text-align: center;
     color:#328eff;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
     background: url("./background2.png");
     background-size: cover;
     background-blend-mode: lighten;
@@ -30,7 +31,7 @@ body{
     background-repeat: no-repeat;
     background-size: contain;
     margin-top: 50px;
-    padding-top:100px;
+    padding-top:50px;
 }
 
 .shadow {
