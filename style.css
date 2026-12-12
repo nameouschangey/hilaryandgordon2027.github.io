@@ -10,8 +10,10 @@
 
 body{
     text-align: center;
+    ccolor:#3e77cd;
+    dcolor:#7a422c;
     color:#1989cf;
-    font-family: 'Handlee', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Century', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: medium;
     background: url("./assets/background.png");
     background-size: 100% auto;
@@ -20,7 +22,8 @@ body{
 }
 
 h1,h2,h3 {
-    color:#037eca;
+    cccolor:#aa6e57;
+    ccolor:#037eca;
     padding-top: 25px;
     text-align: center;
 }
@@ -94,7 +97,7 @@ h1,h2,h3 {
     max-width: 780px;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 50px;
+    margin-top: 100px;
     
     position: relative;
     
